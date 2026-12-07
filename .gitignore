@@ -1,0 +1,14 @@
+# ISOs, dumps e saídas: nunca vão para o repositório
+*.iso
+*.cso
+*.pbp
+*.bin
+*.dat.tmp
+*.zip
+*.7z
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+ingles.json
